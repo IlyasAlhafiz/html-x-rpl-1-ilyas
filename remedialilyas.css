@@ -1,0 +1,32 @@
+.marketplace {
+    text-shadow: 2px 4px 6px black;
+}
+
+.register {
+    box-shadow: 2px 4px 6px;
+}
+
+.login {
+    box-shadow:2px 4px 6px;
+}
+
+.gambarsepatu {
+    width: 160px;
+    padding: 10px;
+    border: 2px solid black;
+    margin: 40px;
+    margin-top: 50px;
+    box-shadow: 2px 4px 6px black;
+    border-radius: 20px;
+}
+
+.border-promosi {
+    width: 250px;
+    border: 2px solid black;
+    margin: 40px ;
+}
+
+.border-promosi2 {
+    width: 250px;
+    border: 2px solid black;
+}

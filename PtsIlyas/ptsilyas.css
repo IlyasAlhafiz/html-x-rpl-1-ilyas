@@ -1,0 +1,38 @@
+body {
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('OIP.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: transparent;
+}
+
+.login {
+    text-shadow: 2px black;
+}
+
+.tabel {
+    background-color: white;
+    box-shadow: 2px 4px 6px black;
+    border-radius: 8px;
+}
+
+.button {
+    width: 90%;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 2px 4px 6px black;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.text {
+    background-color: transparent;
+}
+
+.register {
+    color: black;
+}
